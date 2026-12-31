@@ -2,17 +2,17 @@
 
 # Test & RAG Evaluation dependencies (do not install in runtime Docker image)
 pytest==9.2.0
-pytest-asyncio==1.4.1
-deepeval==4.3.2
+pytest-asyncio==1.5.0
+deepeval==4.3.7
 
 # Security scanning
 bandit==1.9.4
 
 # Static type checking
-mypy==2.4.1
+mypy==2.5.0
 
 # Code formatting
-black==26.10.1
+black==26.12.0
 
 # Linting
-flake8==7.4.1
+flake8==7.5.0
